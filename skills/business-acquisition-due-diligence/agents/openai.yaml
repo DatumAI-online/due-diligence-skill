@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Acquisition Due Diligence"
+  short_description: "Research and score acquisition targets"
+  default_prompt: "Use $business-acquisition-due-diligence to evaluate this acquisition target using industry research, normalized cash flow, and an evidence-based scorecard."

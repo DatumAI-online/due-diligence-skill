@@ -1,0 +1,26 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "datum-ai-skills",
+  "owner": {
+    "name": "Datum AI LLC"
+  },
+  "metadata": {
+    "description": "Datum AI business and accounting workflow skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "business-acquisition-due-diligence",
+      "description": "Research and evaluate business acquisitions using industry-specific operating cycles, benchmarks, normalized cash flow, adaptive scoring, and evidence-based deal protections.",
+      "author": {
+        "name": "Datum AI LLC"
+      },
+      "category": "business",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/business-acquisition-due-diligence"
+      ]
+    }
+  ]
+}
